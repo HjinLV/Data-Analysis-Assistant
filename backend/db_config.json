@@ -1,0 +1,43 @@
+{
+    "current": "default_sqlite",
+    "connections": {
+        "default_sqlite": {
+            "name": "默认SQLite数据库",
+            "type": "sqlite",
+            "path": "data_agent.db",
+            "description": "本地示例数据库，包含产品、用户、订单等测试数据"
+        }
+    },
+    "_help": {
+        "说明": "后端人员在此文件中配置数据库连接",
+        "支持的数据库类型": ["sqlite", "mysql", "postgresql"],
+        "SQLite配置示例": {
+            "name": "我的SQLite数据库",
+            "type": "sqlite",
+            "path": "/path/to/database.db",
+            "description": "数据库描述"
+        },
+        "MySQL配置示例": {
+            "name": "生产MySQL数据库",
+            "type": "mysql",
+            "host": "localhost",
+            "port": 3306,
+            "database": "mydb",
+            "user": "root",
+            "password": "your_password",
+            "description": "生产环境MySQL"
+        },
+        "PostgreSQL配置示例": {
+            "name": "分析数据库",
+            "type": "postgresql",
+            "host": "localhost",
+            "port": 5432,
+            "database": "analytics",
+            "user": "postgres",
+            "password": "your_password",
+            "schema": "public",
+            "description": "数据分析PostgreSQL"
+        },
+        "切换数据库": "修改 current 字段为目标连接的key"
+    }
+}

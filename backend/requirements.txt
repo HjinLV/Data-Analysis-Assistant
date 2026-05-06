@@ -1,0 +1,20 @@
+# DataAgent 依赖
+
+# Web 框架
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# 数据验证
+pydantic>=2.0.0
+
+# SQL 解析
+sqlparse>=0.4.4
+
+# OpenAI SDK (兼容 Kimi/DeepSeek/OpenAI)
+openai>=1.0.0
+
+# MySQL 支持 (可选)
+# pymysql>=1.1.0
+
+# PostgreSQL 支持 (可选)
+# psycopg2-binary>=2.9.0
